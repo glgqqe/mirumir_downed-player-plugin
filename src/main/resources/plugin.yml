@@ -1,0 +1,13 @@
+name: DownedPlayer
+version: '${project.version}'
+main: com.example.downedplayer.DownedPlayerPlugin
+api-version: '1.21'
+author: YourName
+description: Allows players to be downed after death and revived by other players
+
+commands:
+  skip:
+    description: Skip the death timer
+    usage: /skip
+    aliases: [skipdeath]
+
